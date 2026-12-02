@@ -8,3 +8,58 @@
 
 - Anxo Vázquez Lorenzo
 
+## Preparativos
+
+### Correciones
+
+Antes de empezar correguí los errores de las facturas de la tarea 11 que me dejaste en la retroalimentación:
+
+- La `F2026-0101` da 3.486,86 € y debe dar 3.644,16 €: faltan 2 unidades de `SV-002` (son 3)
+
+- La `F2026-0102` y la `F2026-0106` tienen fecha 30 nov: deben ser el 06/10 y el 28/10
+
+### Backup de la base de datos
+
+Una vez hechas las correcciones hice una copia de seguridad de la base de datos y un duplicado para que, en caso de cometer algún error fatal, poder restablecerla.
+
+### Activar las opciones de inventario
+
+Con el modo desarrollador activo activo:
+
+- Ubicacciones de almacenamiento
+
+- Números de serie y lote
+
+- Variantes
+
+Y le doy a guardar.
+
+![opciones-inventario](./imgs/opciones-inventario.png)
+
+## Ejercicio 1 - Estructura y existencias
+
+### Almacenes
+
+Cambio el nombre del almacén:
+
+![almacén-central](./imgs/almacén-central.png)
+
+En el contacto de `ParguelaPlus` añado la dirección de entrega:
+
+![dir-entrega](./imgs/dir-tienda-entraga.png)
+
+Creo un nuevo almacén para la tienda de vigo indicando que se reabastezca desde el almaccén central:
+
+![tienda-vigo](./imgs/almacénnuevo.png)
+
+### Portátiles
+
+Cambio en las fichas de los portátiles la trazavilidad a `Por número de serie único` y la política de facturación en `Cantidades entregadas`.
+
+![ficha-lap](./imgs/ficha-portatiles.png)
+
+### Existencias iniciales
+
+Creo el siguiente inventario y cuando le doy a `Aplicar todo` pongo en `Motivo de inventario` Inventario inicial 31/10/2026.
+
+![inventario](./imgs/inventario.png)
