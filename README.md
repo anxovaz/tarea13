@@ -170,4 +170,32 @@ En `Inventario->Informes->Stock` filtro por `HW-001`
 
 ![informe](./imgs/informestock.png)
 
+## Ejercicio 5 - Traslados
+
+### Crear el traslado
+
+Creo un nuevo traslado interno para `TIE/Stock` con los teclados y ratones inalámbricos y lo marco como `Pendiente`:
+
+![traslado](./imgs/trasinterno.png)
+
+### Traslado de sólo 5
+
+En donde pone `Cantidad` pongo 5 y le doy a validar y me aparece `Entrega parcial`:
+
+![parcial](./imgs/entrega_parcial.png)
+
+Después valido el traslado de las 3 restantes.
+
+![restante](./imgs/trasladorestante.png)
+
+### Comprobar existencias
+
+En `Invenario->Informes->Stock` compruebo las existencias del kit de teclado y ratón inalámbricos agrupando por `Ubicaciones`:
+
+![existencias](./imgs/existencias.png)
+
+
+
+
+
 
