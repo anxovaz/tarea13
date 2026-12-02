@@ -208,6 +208,12 @@ Creo un roducto con estas características:
 
 https://github.com/user-attachments/assets/cd55d1ab-d3e5-4ba7-a8d9-8f8931604581
 
+### Prueba
+
+Pruebo a crear un presupuesto sin confirmarlo para `Academia Castelao` y veo los precios:
+
+![presupuesto](./imgs/preciosfundaspresupuesto.png)
+
 
 
 
