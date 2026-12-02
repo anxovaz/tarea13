@@ -204,6 +204,12 @@ Creo un atributo `Tamaño`:
 
 ### El Producto
 
+Creo un roducto con estas características:
+
+https://github.com/user-attachments/assets/cd55d1ab-d3e5-4ba7-a8d9-8f8931604581
+
+
+
 
 
 
