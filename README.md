@@ -10,7 +10,7 @@
 
 ## Preparativos
 
-### Correciones
+### Correcciones
 
 Antes de empezar correguí los errores de las facturas de la tarea 11 que me dejaste en la retroalimentación:
 
@@ -24,9 +24,9 @@ Una vez hechas las correcciones hice una copia de seguridad de la base de datos 
 
 ### Activar las opciones de inventario
 
-Con el modo desarrollador activo activo:
+Con el modo desarrollador activo:
 
-- Ubicacciones de almacenamiento
+- Ubicaciones de almacenamiento
 
 - Números de serie y lote
 
@@ -48,13 +48,13 @@ En el contacto de `ParguelaPlus` añado la dirección de entrega:
 
 ![dir-entrega](./imgs/dir-tienda-entraga.png)
 
-Creo un nuevo almacén para la tienda de vigo indicando que se reabastezca desde el almaccén central:
+Creo un nuevo almacén para la tienda de vigo indicando que se reabastezca desde el almacén central:
 
 ![tienda-vigo](./imgs/almacénnuevo.png)
 
 ### Portátiles
 
-Cambio en las fichas de los portátiles la trazavilidad a `Por número de serie único` y la política de facturación en `Cantidades entregadas`.
+Cambio en las fichas de los portátiles la trazabilidad a `Por número de serie único` y la política de facturación en `Cantidades entregadas`.
 
 ![ficha-lap](./imgs/ficha-portatiles.png)
 
@@ -68,7 +68,7 @@ Creo el siguiente inventario y cuando le doy a `Aplicar todo` pongo en `Motivo d
 
 ### Cobros de octubre
 
-Para marcar como pagada una factura entro en la factura y le doy a pagar, me fijo que el banco sea el de `BBVA`, que la feccha sea correcta y la cuantía.
+Para marcar como pagada una factura entro en la factura y le doy a pagar, me fijo que el banco sea el de `BBVA`, que la fecha sea correcta y la cuantía.
 
 ![pago](./imgs/pagocliente.png)
 
@@ -102,7 +102,7 @@ Le doy a `Enviar Sdp` con un correo falso y me deja ver el presupuesto, le doy a
 
 ### Recepción
 
-Le doy a recivir y en el albarán de entrada pongo los números de serie.
+Le doy a recibir y en el albarán de entrada pongo los números de serie.
 
 ![recepción](./imgs/recepción.png)
 
@@ -122,7 +122,7 @@ El resultado:
 
 ### Presupuesto de pedido
 
-Creo un nuevo presupuesto de 3 unidades de `HW-001` a `Distribuciones Atlántico S.L.`y le doy a `Enviar` y `Confirmar`, y me fijo en el botón `Entrega` y que las columnas `Entragado` y `Facturado` están a 0.
+Creo un nuevo presupuesto de 3 unidades de `HW-001` a `Distribuciones Atlántico S.L.`y le doy a `Enviar` y `Confirmar`, y me fijo en el botón `Entrega` y que las columnas `Entregado` y `Facturado` están a 0.
 
 ![pres](./imgs/presupuesto-pedido.png)
 
@@ -142,7 +142,7 @@ Al continuar y volver al pedido me sale en la parte superior 2 entregas:
 
 ### Facturar lo entregado
 
-Vuelvo al pedido y le doy a `Crear Factura` y dejo la opción de `Factura Normal`,al abrirse el borrador compruebo que es de sólo dos únidades y que, al confirmarlo, el número asignado es `F2026-0107`, para terminar le doy a `Pagar`.
+Vuelvo al pedido y le doy a `Crear Factura` y dejo la opción de `Factura Normal`, al abrirse el borrador compruebo que es de sólo dos unidades y que, al confirmarlo, el número asignado es `F2026-0107`, para terminar le doy a `Pagar`.
 
 ![pago-parcial](./imgs/pagoparcial.png)
 
@@ -190,7 +190,7 @@ Después valido el traslado de las 3 restantes.
 
 ### Comprobar existencias
 
-En `Invenario->Informes->Stock` compruebo las existencias del kit de teclado y ratón inalámbricos agrupando por `Ubicaciones`:
+En `Inventario->Informes->Stock` compruebo las existencias del kit de teclado y ratón inalámbricos agrupando por `Ubicaciones`:
 
 ![existencias](./imgs/existencias.png)
 
@@ -204,7 +204,7 @@ Creo un atributo `Tamaño`:
 
 ### El Producto
 
-Creo un roducto con estas características:
+Creo un producto con estas características:
 
 https://github.com/user-attachments/assets/cd55d1ab-d3e5-4ba7-a8d9-8f8931604581
 
@@ -214,8 +214,29 @@ Pruebo a crear un presupuesto sin confirmarlo para `Academia Castelao` y veo los
 
 ![presupuesto](./imgs/preciosfundaspresupuesto.png)
 
+## Copia Final
 
+Nombre archivo: `123456_odoo_2026-12-02_21-57-06.zip`
 
+Contraseña: 123456
 
+Base de datos: odoo
+
+sha256sum: 4352114e33a532a10980f9783a84a5ecefa46402757f39d2603c6321462e8f0a   123456_odoo_2026-12-02_21-57-06.zip
+
+## Incidencias 
+
+| Fecha | Síntoma | Causa | Solución |
+| :--- | :--- | :--- | :--- |
+| 02/12/26 | Stock insuficiente en un traslado | Me equivoqué al poner el almacén de origen, por lo cual no detectaba los teclados y ratones inalámbricos | Corregir el almacen de origen |
+| 02/12/26 | Existencias incorrectas al trasladarlas | Se me olvidó marcar como validada la segunda entrega parcial (ejercicio 5) | Marcarla como Validada y volver a comprobar |
+
+## Bibliografía y Uso de IA
+
+- Gemini - Rastrear Inventario
+
+    Prompt: ¿Dónde puedo encontrar, en odoo community 19, la opción de rastrear inventario de un producto?
+
+    Uso: lo utilicé para ajustar la trazabilidad de los productos.
 
 
