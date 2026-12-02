@@ -90,5 +90,32 @@ Le pago a todos los proveedores menos a `Marta Gómez`:
 
 ![proveedores](./imgs/pagos-proveedores.png)
 
-## Ejercicio 3 - 
+## Ejercicio 3 - Compra
+
+### Pedido de compra
+
+Creo una solicitud de presupuesto para `3 portátiles PRO` a `Infodistribución Galicia S.A.` indicando que lo entregen en el almacén central.
+
+![solicitud](./imgs/solpresupuesto.png)
+
+Le doy a `Enviar Sdp` con un correo falso y me deja ver el presupuesto, le doy a enviar y confirmar pedido para confirmarlo.
+
+### Recepción
+
+Le doy a recivir y en el albarán de entrada pongo los números de serie.
+
+![recepción](./imgs/recepción.png)
+
+Le doy a `Validar` al terminar.
+
+### Factura del proveedor y pago
+
+Añado la factura del proveedor y le doy a `Pagar`:
+
+![factu-provedor](./imgs/factura-proveedor.png)
+
+El resultado:
+
+![res-ej3](./imgs/resultadoej3.png)
+
 
