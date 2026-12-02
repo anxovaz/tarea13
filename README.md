@@ -63,3 +63,32 @@ Cambio en las fichas de los portátiles la trazavilidad a `Por número de serie 
 Creo el siguiente inventario y cuando le doy a `Aplicar todo` pongo en `Motivo de inventario` Inventario inicial 31/10/2026.
 
 ![inventario](./imgs/inventario.png)
+
+## Ejercicio 2 - Cobros y pagos
+
+### Cobros de octubre
+
+Para marcar como pagada una factura entro en la factura y le doy a pagar, me fijo que el banco sea el de `BBVA`, que la feccha sea correcta y la cuantía.
+
+![pago](./imgs/pagocliente.png)
+
+Una vez pagadas se verían así:
+
+![pagadas](./imgs/facturas-clientes.png)
+
+### Cobro parcial
+
+En la `Ferretería O Castro` creo un cobro parcial con la cantidad de 150€.
+
+![parcial](./imgs/parcial.png)
+
+![resultado](./imgs/resultados-clientes.png)
+
+### Pagos a proveedores
+
+Le pago a todos los proveedores menos a `Marta Gómez`:
+
+![proveedores](./imgs/pagos-proveedores.png)
+
+## Ejercicio 3 - 
+
