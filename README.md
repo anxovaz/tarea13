@@ -194,7 +194,15 @@ En `Invenario->Informes->Stock` compruebo las existencias del kit de teclado y r
 
 ![existencias](./imgs/existencias.png)
 
+## Ejercicio 6 - Variantes
 
+### Atributo
+
+Creo un atributo `Tamaño`:
+
+![tamaño](./imgs/atributo-tamanho.png)
+
+### El Producto
 
 
 
