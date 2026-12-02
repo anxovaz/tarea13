@@ -118,4 +118,56 @@ El resultado:
 
 ![res-ej3](./imgs/resultadoej3.png)
 
+## Ejercicio 4 - Venta y Rastreabilidad
+
+### Presupuesto de pedido
+
+Creo un nuevo presupuesto de 3 unidades de `HW-001` a `Distribuciones Atlántico S.L.`y le doy a `Enviar` y `Confirmar`, y me fijo en el botón `Entrega` y que las columnas `Entragado` y `Facturado` están a 0.
+
+![pres](./imgs/presupuesto-pedido.png)
+
+### Entrega de sólo 2
+
+En la sección de operación detallada borro el tercer portátil y sólo dejo los dos primeros y le doy a guardar:
+
+![detallada](./imgs/operaciondetallada.png)
+
+Compruebo que el campo demanda está a 3 y Cantidad a 2 y le doy a `Validar`, al darle me avisa de la `Entrega Parcial`:
+
+![parcial](./imgs/aviso-entregaparcial.png)
+
+Al continuar y volver al pedido me sale en la parte superior 2 entregas:
+
+![resultado](./imgs/resultadoentregaparcial.png)
+
+### Facturar lo entregado
+
+Vuelvo al pedido y le doy a `Crear Factura` y dejo la opción de `Factura Normal`,al abrirse el borrador compruebo que es de sólo dos únidades y que, al confirmarlo, el número asignado es `F2026-0107`, para terminar le doy a `Pagar`.
+
+![pago-parcial](./imgs/pagoparcial.png)
+
+### Completar el pedido
+
+Para completar el pedido abro la entrega pendiente y la valido con el número de serie `HW001-0003` y creo la factura de la unidad que falta:
+
+![restante](./imgs/factu-restante.png)
+
+Al terminar confirmo y pago y compruebo que quedó completamente facturado:
+
+![completa](./imgs/factura-completa.png)
+
+### Rastreabilidad
+
+Compruebo la trazabilidad del lote entero:
+
+![lote](./imgs/trazabilidad-lote.png)
+
+Y la de `HW001-0001`:
+
+![hw001-0001](./imgs/trazhw001-0001.png)
+
+En `Inventario->Informes->Stock` filtro por `HW-001`
+
+![informe](./imgs/informestock.png)
+
 
